@@ -1,0 +1,7 @@
+﻿id,edge_type,from_node,to_node,status,notes
+EDGE-0001,AUTHORED,AUTH-0001,BOOK-0001,Seed,الكليني مؤلف الكافي
+EDGE-0002,AUTHORED,AUTH-0002,BOOK-0002,Seed,الطباطبائي مؤلف الميزان
+EDGE-0003,BELONGS_TO_SUBJECT,CON-0007,SUBJ-0019,Seed,الإمامة ضمن العقائد/الإمامة
+EDGE-0004,HAS_PARENT,CON-0008,CON-0007,Seed,العصمة من مباحث الإمامة
+EDGE-0005,DEPENDS_ON,PROMPT-0001,CON-0007,Seed,التوثيق يحتاج ربط المفاهيم
+EDGE-0006,TESTS,TEST-0001,CON-0007,Seed,اختبار أدلة الإمامة

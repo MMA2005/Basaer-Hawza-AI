@@ -1,0 +1,13 @@
+﻿id,type,label_ar,label_en,subject_id,status
+CON-0007,Concept,الإمامة,Imamate,SUBJ-0019,Approved
+CON-0008,Concept,العصمة,Infallibility,SUBJ-0019,Draft
+CON-0016,Concept,الاجتهاد,Ijtihad,SUBJ-0012,Draft
+CON-0017,Concept,التقليد,Taqlid,SUBJ-0007,Draft
+SUBJ-0019,Subject,الإمامة,Imamate,,Approved
+SUBJ-0012,Subject,أصول الفقه,Usul al-Fiqh,,Approved
+BOOK-0001,Book,الكافي,Al-Kafi,SUBJ-0004,Seed
+BOOK-0002,Book,تفسير الميزان,Al-Mizan,SUBJ-0002,Seed
+AUTH-0001,Author,محمد بن يعقوب الكليني,Al-Kulayni,,Seed
+AUTH-0002,Author,محمد حسين الطباطبائي,Allama Tabatabai,,Seed
+PROMPT-0001,PromptModule,وحدة التوثيق,Citation Module,,Draft
+TEST-0001,Test,اختبار أدلة الإمامة,Imamate Evidence Test,,Draft
